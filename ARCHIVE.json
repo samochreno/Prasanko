@@ -1,13 +1,13 @@
 {
   "reconstructed_at": "2026-11-30T00:40:45.161460+00:00",
-  "backup": "Movement Prasanka - Copy (2).zip",
-  "backup_sha256": "4308b293906f6af4af2152f47c646129249ed23144ff0373698c3741aecaeb57",
-  "snapshot_date": "2021-01-23T17:58:46+01:00",
+  "backup": "Vyplata.zip",
+  "backup_sha256": "56d44b4e1aa2c20b7dde54fbb3f0298bf622318d592b1c0fb3c01fdb24cab24c",
+  "snapshot_date": "2021-01-25T13:32:54+01:00",
   "date_basis": "Estimated from latest archived timestamp of own scripts/scenes; timezone assumed Europe/Bratislava.",
   "source_in_this_backup": true,
-  "source_snapshot": "Movement Prasanka - Copy (2).zip",
-  "source_file_count": 248,
-  "original_project_prefix": "Movement Prasanka - Copy (2)/",
+  "source_snapshot": "Vyplata.zip",
+  "source_file_count": 537,
+  "original_project_prefix": "Movement Prasanka/",
   "windows_executables_in_backup": [],
-  "release_tag": "snapshot-2021-01-23"
+  "release_tag": "snapshot-2021-01-25"
 }

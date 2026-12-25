@@ -21,6 +21,8 @@ A small pixel-art farm with one curious pig. Mud slows it down, and its hooves s
 
 ## Videos
 
+GitHub can't play larger videos in the browser. Open one and choose **View raw** to download it.
+
 | Video | Length | What it shows |
 |---|---|---|
 | [Mud and the lake](docs/videos/01-east-mud-and-lake.mp4) | 0:18 | Speed and hooves changing in the mud |
